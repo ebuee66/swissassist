@@ -1,10 +1,31 @@
 # SwissAssist
 
-Explains Swiss official letters in twelve languages: German, English, Turkish, Ukrainian, Russian, Albanian, Portuguese, Spanish, Arabic, Dari, Pashto and Tigrinya. Take a photo or paste the text and see what is being asked, by when, and which real office can answer you.
+A web app that explains Swiss official letters in 12 languages.
 
-It can also read the explanation aloud, answer questions from official websites and draft simple reply letters.
+**Try it:** https://swissassist.vercel.app  
+**Demo video:** https://youtu.be/LJcLtcNrszE
 
-I built it because official letters are hard to understand when you are new in Switzerland.
+## Why I made it
+
+For a foreigner in Switzerland it can be hard to find the right information. Even when it is not hard, it takes time. You contact an office and wait until they get back to you. For people who are new here and do not speak the language at all, it is even harder.
+
+I am a foreigner here myself, and I wanted to make this shorter and easier.
+
+I made a first version in spring 2026 and rebuilt it from scratch in December. The idea is mine, the code was written with Claude. I had three rules from the start:
+
+- no misleading information
+- real official sources
+- the app must not play lawyer
+
+## What it does
+
+- Take a photo of a letter or paste the text. You see what is asked, by when, and which office can help.
+- Ask a question. The answer comes only from official websites and shows its sources.
+- Find the contact of the right office.
+- Write a simple reply, for example to ask for more time.
+- Listen to the explanation, if your device has a voice for your language.
+
+Languages: German, English, Turkish, Ukrainian, Russian, Albanian, Portuguese, Spanish, Arabic, Dari, Pashto and Tigrinya.
 
 **Not legal advice. Not part of any authority.**
 
@@ -57,4 +78,4 @@ The sample letter works without a key.
 - The rate limit is kept in memory. Set a monthly spend limit in the Claude Console before going public.
 - Translations were not reviewed by native speakers yet. The app says so in every machine-translated language.
 - Reading aloud needs a voice on the device. There is often none for Pashto, Dari or Tigrinya.
-- The privacy text in `lib/legal.js` is a careful draft, not checked by a lawyer. Fill in `lib/operator.js` before publishing.
+- The privacy text in `lib/legal.js` is a careful draft, not checked by a lawyer.
